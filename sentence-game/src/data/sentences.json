@@ -1,0 +1,244 @@
+{
+  "errorTypes": [
+    {
+      "id": 1,
+      "name": "Capitalization",
+      "description": "Fix capitalization errors in sentences",
+      "icon": "✏️",
+      "color": "#6366f1",
+      "sentences": [
+        {
+          "id": 1,
+          "level": 1,
+          "text": "my friend sarah loves to read books.",
+          "correct": "My friend Sarah loves to read books.",
+          "explanation": "Sentences must start with a capital letter, and proper names (like 'Sarah') should always be capitalized.",
+          "options": [
+            "My friend Sarah loves to read books.",
+            "my friend Sarah loves to read books.",
+            "My friend sarah loves to read books.",
+            "my friend sarah loves to read Books."
+          ]
+        },
+        {
+          "id": 2,
+          "level": 1,
+          "text": "we visited new york city last summer.",
+          "correct": "We visited New York City last summer.",
+          "explanation": "The first word 'We' and the proper noun 'New York City' need to be capitalized.",
+          "options": [
+            "We visited New York City last summer.",
+            "we visited New york city last summer.",
+            "We visited new York City last summer.",
+            "We Visited New York City Last Summer."
+          ]
+        },
+        {
+          "id": 3,
+          "level": 2,
+          "text": "The eiffel tower in paris is a famous landmark.",
+          "correct": "The Eiffel Tower in Paris is a famous landmark.",
+          "explanation": "'Eiffel Tower' and 'Paris' are proper nouns and must be capitalized.",
+          "options": [
+            "The Eiffel Tower in Paris is a famous landmark.",
+            "The eiffel tower in Paris is a famous landmark.",
+            "The Eiffel Tower in paris is a famous landmark.",
+            "The Eiffel tower in Paris is a famous landmark."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Comma Splices",
+      "description": "Fix incorrectly joined independent clauses",
+      "icon": "🔗",
+      "color": "#8b5cf6",
+      "sentences": [
+        {
+          "id": 4,
+          "level": 1,
+          "text": "I love pizza, my brother prefers tacos.",
+          "correct": "I love pizza, but my brother prefers tacos.",
+          "explanation": "Two independent clauses cannot be joined with just a comma. Add a coordinating conjunction (and, but, or, so) or use a semicolon.",
+          "options": [
+            "I love pizza, but my brother prefers tacos.",
+            "I love pizza; my brother prefers tacos.",
+            "I love pizza, my brother prefers tacos.",
+            "I love pizza my brother prefers tacos."
+          ]
+        },
+        {
+          "id": 5,
+          "level": 1,
+          "text": "The movie was great, I want to see it again.",
+          "correct": "The movie was great, so I want to see it again.",
+          "explanation": "Use a coordinating conjunction like 'so' to properly connect these two related thoughts.",
+          "options": [
+            "The movie was great, so I want to see it again.",
+            "The movie was great; I want to see it again.",
+            "The movie was great, I want to see it again.",
+            "The movie was great I want to see it again."
+          ]
+        },
+        {
+          "id": 6,
+          "level": 2,
+          "text": "She studied hard for the test, she still felt nervous.",
+          "correct": "She studied hard for the test, yet she still felt nervous.",
+          "explanation": "The word 'yet' shows the contrast between studying hard and still feeling nervous.",
+          "options": [
+            "She studied hard for the test, yet she still felt nervous.",
+            "She studied hard for the test; she still felt nervous.",
+            "She studied hard for the test, she still felt nervous.",
+            "She studied hard for the test and she still felt nervous."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Subject-Verb Agreement",
+      "description": "Make subjects and verbs agree in number",
+      "icon": "🤝",
+      "color": "#10b981",
+      "sentences": [
+        {
+          "id": 7,
+          "level": 1,
+          "text": "The dogs runs in the park every morning.",
+          "correct": "The dogs run in the park every morning.",
+          "explanation": "The plural subject 'dogs' requires the plural verb 'run', not 'runs'.",
+          "options": [
+            "The dogs run in the park every morning.",
+            "The dogs runs in the park every morning.",
+            "The dog run in the park every morning.",
+            "The dogs running in the park every morning."
+          ]
+        },
+        {
+          "id": 8,
+          "level": 1,
+          "text": "Each of the students have a textbook.",
+          "correct": "Each of the students has a textbook.",
+          "explanation": "'Each' is singular, so it takes the singular verb 'has', even though 'students' is plural.",
+          "options": [
+            "Each of the students has a textbook.",
+            "Each of the students have a textbook.",
+            "Each of the student has a textbook.",
+            "Each of the students having a textbook."
+          ]
+        },
+        {
+          "id": 9,
+          "level": 2,
+          "text": "The team of players are warming up for the game.",
+          "correct": "The team of players is warming up for the game.",
+          "explanation": "The subject is 'team' (singular), not 'players'. Collective nouns like 'team' take singular verbs.",
+          "options": [
+            "The team of players is warming up for the game.",
+            "The team of players are warming up for the game.",
+            "The teams of players is warming up for the game.",
+            "The team of player is warming up for the game."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Run-on Sentences",
+      "description": "Fix sentences that run together without proper punctuation",
+      "icon": "🏃",
+      "color": "#f59e0b",
+      "sentences": [
+        {
+          "id": 10,
+          "level": 1,
+          "text": "I woke up late I missed the bus.",
+          "correct": "I woke up late, so I missed the bus.",
+          "explanation": "Two complete thoughts need proper punctuation and a connecting word.",
+          "options": [
+            "I woke up late, so I missed the bus.",
+            "I woke up late. I missed the bus.",
+            "I woke up late I missed the bus.",
+            "I woke up late; I missed the bus."
+          ]
+        },
+        {
+          "id": 11,
+          "level": 1,
+          "text": "The sun was shining it was a beautiful day.",
+          "correct": "The sun was shining, and it was a beautiful day.",
+          "explanation": "Add a comma and conjunction to properly join these independent clauses.",
+          "options": [
+            "The sun was shining, and it was a beautiful day.",
+            "The sun was shining. It was a beautiful day.",
+            "The sun was shining it was a beautiful day.",
+            "The sun was shining; it was a beautiful day."
+          ]
+        },
+        {
+          "id": 12,
+          "level": 2,
+          "text": "My dog loves to play fetch he could do it all day long.",
+          "correct": "My dog loves to play fetch; he could do it all day long.",
+          "explanation": "A semicolon works well here to connect two closely related complete thoughts.",
+          "options": [
+            "My dog loves to play fetch; he could do it all day long.",
+            "My dog loves to play fetch, he could do it all day long.",
+            "My dog loves to play fetch he could do it all day long.",
+            "My dog loves to play fetch and he could do it all day long."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Sentence Fragments",
+      "description": "Identify and fix incomplete sentences",
+      "icon": "🧩",
+      "color": "#ef4444",
+      "sentences": [
+        {
+          "id": 13,
+          "level": 1,
+          "text": "Because I was tired.",
+          "correct": "I went to bed early because I was tired.",
+          "explanation": "This fragment starts with 'because' but doesn't have a complete main clause. It needs to tell us what happened.",
+          "options": [
+            "I went to bed early because I was tired.",
+            "Because I was tired, went to bed early.",
+            "Because I was tired.",
+            "I was tired because."
+          ]
+        },
+        {
+          "id": 14,
+          "level": 1,
+          "text": "Running through the park with my dog.",
+          "correct": "I was running through the park with my dog.",
+          "explanation": "This fragment lacks a subject and helping verb. Who was running?",
+          "options": [
+            "I was running through the park with my dog.",
+            "Running through the park with my dog.",
+            "Through the park running with my dog.",
+            "My dog running through the park."
+          ]
+        },
+        {
+          "id": 15,
+          "level": 2,
+          "text": "After finishing my homework and cleaning my room.",
+          "correct": "After finishing my homework and cleaning my room, I played video games.",
+          "explanation": "This fragment tells us 'when' but doesn't tell us what happened. It needs a main clause.",
+          "options": [
+            "After finishing my homework and cleaning my room, I played video games.",
+            "After finishing my homework and cleaning my room.",
+            "Finishing my homework and cleaning my room after.",
+            "I finishing my homework and after cleaning my room."
+          ]
+        }
+      ]
+    }
+  ]
+}
